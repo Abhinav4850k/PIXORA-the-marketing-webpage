@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="pixora small.png">
+    <title>PIXORA</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil:opsz,wght@10..72,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Stack+Sans+Text:wght@200..700&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil:opsz,wght@10..72,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Science+Gothic:wght@100..900&family=Share+Tech&family=Stack+Sans+Text:wght@200..700&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil:opsz,wght@10..72,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Science+Gothic:wght@100..900&family=Stack+Sans+Text:wght@200..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css"
+        integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        .img1 {
+            width: 10%;
+            height: auto;
+        }
+
+        #intro {
+            background-image: url("bg img.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            width: 100%;
+            height: 800px;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6),
+                    rgba(0, 0, 0, 0.6)),
+                url("bg img.jpg");
+        }
+
+        .welcome {
+            font-family: "Montserrat", sans-serif;
+            color: #ffffff80;
+            text-transform: uppercase;
+            position: absolute;
+            top: 250px;
+            left: 160px;
+            font-size: 1.3rem;
+        }
+
+        .site {
+            font-family: "Montserrat", sans-serif;
+            color: white;
+            position: relative;
+            top: 150px;
+            font-size: 4.5rem;
+            margin-left: 140px;
+        }
+
+        .fa-bars {
+            color: white;
+            font-size: 30px;
+            position: absolute;
+            left: 95%;
+            bottom: 92%;
+        }
+
+        .menu {
+            color: white;
+            font-size: 1.3rem;
+            font-family: "montserrat-medium", sans-serif;
+            position: absolute;
+            top: 35px;
+            left: 91%;
+        }
+
+        .fa-facebook-official {
+            color: blue;
+            font-size: 24px;
+            margin-left: 90%;
+            position: absolute;
+            bottom: 390px;
+            left: 90px;
+            cursor: pointer;
+        }
+
+        .fa-twitter {
+            color: #1DA1F2;
+            font-size: 24px;
+            position: absolute;
+            left: 96%;
+            bottom: 330px;
+            cursor: pointer;
+        }
+
+        .fa-instagram {
+            font-size: 24px;
+            color: #E1306C;
+            margin-left: 96%;
+            position: absolute;
+            bottom: 280px;
+            cursor: pointer;
+        }
+
+        .fa-whatsapp {
+            color: green;
+            font-size: 24px;
+            position: absolute;
+            left: 96%;
+            bottom: 230px;
+            cursor: pointer;
+        }
+
+        .button1 {
+            width: 215px;
+            background-color: transparent;
+            height: 50px;
+            color: white;
+            border: 2px solid white;
+            font-family: "montserrat";
+            font-size: 1.0rem;
+            position: absolute;
+            bottom: 30px;
+            cursor: pointer;
+            left: 140px;
+            transition-duration: 1s;
+        }
+
+        .button1:hover {
+            background-color: white;
+            color: black;
+        }
+
+        .button2 {
+            width: 215px;
+            background-color: transparent;
+            height: 50px;
+            color: white;
+            border: 2px solid white;
+            font-family: "montserrat";
+            font-size: 1.0rem;
+            position: absolute;
+            bottom: 30px;
+            cursor: pointer;
+            left: 390px;
+            transition-duration: 1s;
+        }
+
+        .button2:hover {
+            background-color: white;
+            color: black;
+        }
+
+        #about {
+            background-color: #ff3ea5;
+            padding-top: 12.2rem;
+            padding-bottom: 9rem;
+            color: black;
+            height: 590px;
+        }
+
+        .hello {
+            font-family: "Montserrat", sans-serif;
+            position: relative;
+            bottom: 100px;
+            margin-left: 697px;
+            font-size: 1.5rem;
+            color: #1a1a1a;
+        }
+
+        .we {
+            font-family: "montserrat-medium", sans-serif;
+            font-size: 3.8rem;
+            line-height: 1.25;
+            color: #ffffff;
+            margin-top: 0;
+            position: relative;
+            margin-left: 550px;
+            bottom: 120px;
+            right: 20px;
+        }
+
+        .pixora {
+            color: #ffd86b;
+        }
+
+        hr {
+            position: relative;
+            bottom: 100px;
+            left: 20px;
+        }
+
+        .paragraph {
+            box-sizing: border-box;
+            padding: 250px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: xx-large;
+            position: relative;
+            bottom: 320px;
+            margin-left: 55px;
+        }
+
+        .count {
+            font-family: "montserrat-bold", sans-serif;
+            font-size: 8.4rem;
+            line-height: 1;
+            color: #FFFFFF;
+            position: relative;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            bottom: 520px;
+            font-weight: 800;
+            font-size: 90px;
+            margin-left: 220px;
+        }
+
+        .award {
+            color: black;
+            font-family: "Montserrat", sans-serif;
+            font-size: 20px;
+            position: relative;
+            bottom: 550px;
+            margin-left: 230px;
+            font-weight: 600;
+        }
+
+        .bar {
+            border-left: 2px solid white;
+            height: 140px;
+            position: relative;
+            bottom: 700px;
+            margin-left: 490px;
+        }
+
+        .count2 {
+            font-family: "montserrat-bold", sans-serif;
+            font-size: 8.4rem;
+            line-height: 1;
+            color: #FFFFFF;
+            position: relative;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            bottom: 830px;
+            font-weight: 800;
+            font-size: 70px;
+            margin-left: 540px;
+        }
+
+        .project {
+            color: black;
+            font-family: "Montserrat", sans-serif;
+            position: relative;
+            bottom: 850px;
+            font-size: 20px;
+            margin-left: 554px;
+        }
+
+        .bar2 {
+            border-left: 2px solid white;
+            height: 140px;
+            position: relative;
+            bottom: 1005px;
+            margin-left: 830px;
+        }
+
+        .count3 {
+            font-family: "montserrat-bold", sans-serif;
+            font-size: 8.4rem;
+            line-height: 1;
+            color: #FFFFFF;
+            position: relative;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            bottom: 192%;
+            font-weight: 800;
+            font-size: 70px;
+            margin-left: 880px;
+        }
+
+        .companies {
+            color: black;
+            font-family: "Montserrat", sans-serif;
+            position: relative;
+            bottom: 195%;
+            font-size: 20px;
+            margin-left: 850px;
+        }
+
+        .bar3 {
+            border-left: 2px solid white;
+            height: 140px;
+            position: relative;
+            bottom: 222%;
+            margin-left: 1129px;
+        }
+
+        .count4 {
+            font-family: "montserrat-bold", sans-serif;
+            font-size: 8.4rem;
+            line-height: 1;
+            color: #FFFFFF;
+            position: relative;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            bottom: 243%;
+            font-weight: 800;
+            font-size: 70px;
+            margin-left: 1160px;
+        }
+
+        .happy {
+            color: black;
+            font-family: "Montserrat", sans-serif;
+            position: relative;
+            bottom: 246%;
+            font-size: 20px;
+            margin-left: 1190px;
+        }
+
+        .what {
+            padding-top: 16.2rem;
+            padding-bottom: 13.2rem;
+            background-color: #FFFFFF;
+            color: #757575;
+            height: 700px;
+        }
+
+        .new {
+            font-family: "montserrat-bold";
+            font-size: 1.2rem;
+            font-weight: 20px;
+            text-transform: uppercase;
+            letter-spacing: .25rem;
+            color: #39b54a;
+            margin-top: 0;
+            margin-bottom: 0;
+            position: relative;
+            margin-left: 660px;
+            bottom: 90px;
+        }
+
+        .display {
+            font-family: "montserrat-medium", sans-serif;
+            font-size: 3.2rem;
+            line-height: 1.255;
+            color: #000000;
+            margin-left: 369px;
+            position: relative;
+            bottom: 98px;
+        }
+
+        .fa-bolt {
+            font-size: 30px;
+            margin-left: 100px;
+
+        }
+
+        .hr {
+            width: 580px;
+            margin-right: 500px;
+        }
+
+        .brand {
+            font-family: "montserrat-medium", sans-serif;
+            color: #000000;
+            font-size: 2rem;
+            margin-left: 130px;
+            position: relative;
+            bottom: 60px;
+        }
+
+        .think {
+            font-family: sans-serif;
+            margin-left: 129px;
+            position: relative;
+            bottom: 80px;
+        }
+
+        .fa-gem {
+            font-size: 30px;
+            margin-left: 909px;
+            position: relative;
+            bottom: 210px;
+        }
+
+        .brand2 {
+            font-family: "montserrat-medium", sans-serif;
+            color: #000000;
+            font-size: 2rem;
+            margin-left: 945px;
+            position: relative;
+            bottom: 270px;
+        }
+
+        .think2 {
+            font-family: sans-serif;
+            margin-left: 893px;
+            position: relative;
+            bottom: 340px;
+            box-sizing: border-box;
+            padding: 50px;
+        }
+
+        .fa-bullseye {
+            color: green;
+            font-size: 30px;
+            position: relative;
+            bottom: 320px;
+            margin-left: 100px;
+        }
+
+        .brand3 {
+            font-family: "montserrat-medium", sans-serif;
+            color: #000000;
+            font-size: 2rem;
+            margin-left: 140px;
+            position: relative;
+            bottom: 380px;
+        }
+
+        .think3 {
+            font-family: sans-serif;
+            margin-left: 94px;
+            position: relative;
+            bottom: 430px;
+            box-sizing: border-box;
+            padding: 40px;
+        }
+
+        .fa-laptop-code {
+            font-size: 30px;
+            margin-left: 909px;
+            position: relative;
+            bottom: 610px;
+            color: green;
+        }
+
+        .brand4 {
+            font-family: "montserrat-medium", sans-serif;
+            color: #000000;
+            font-size: 2rem;
+            margin-left: 950px;
+            position: relative;
+            bottom: 670px;
+        }
+
+        .think4 {
+            font-family: sans-serif;
+            margin-left: 910px;
+            position: relative;
+            bottom: 720px;
+            box-sizing: border-box;
+            padding: 40px;
+        }
+
+        .fa-earth-asia {
+            color: green;
+            font-size: 30px;
+            position: relative;
+            bottom: 690px;
+            margin-left: 90px;
+        }
+
+        .brand5 {
+            font-family: "montserrat-medium", sans-serif;
+            color: #000000;
+            font-size: 2rem;
+            margin-left: 140px;
+            position: relative;
+            bottom: 750px;
+        }
+
+        .think5 {
+            font-family: sans-serif;
+            margin-left: 94px;
+            position: relative;
+            bottom: 800px;
+            box-sizing: border-box;
+            padding: 40px;
+        }
+
+        .fa-code {
+            color: green;
+            font-size: 30px;
+            position: relative;
+            bottom: 998px;
+            margin-left: 920px;
+        }
+
+        .brand6 {
+            font-family: "montserrat-medium", sans-serif;
+            color: #000000;
+            font-size: 2rem;
+            margin-left: 965px;
+            position: relative;
+            bottom: 1060px;
+        }
+
+        .think6 {
+            font-family: sans-serif;
+            margin-left: 935px;
+            position: relative;
+            bottom: 1110px;
+            box-sizing: border-box;
+            padding: 40px;
+        }
+
+        #recent {
+            height: 400px;
+            background-color: black;
+            margin: 0;
+            padding: 0;
+        }
+
+        .glory {
+            background-color: white;
+            height: 600px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .works {
+            font-family: "montserrat", sans-serif;
+            color: #39b54a;
+            font-size: x-large;
+            text-align: center;
+            position: relative;
+            top: 100px;
+        }
+
+        .love {
+            color: white;
+            font-family: "montserrat", sans-serif;
+            position: relative;
+            margin-left: 370px;
+            top: 100px;
+            font-size: 3.1rem;
+        }
+
+        .some {
+            margin-left: 95px;
+        }
+
+        .so1 {
+            border-radius: 10px;
+            border: 2px solid green;
+            width: 300px;
+            height: auto;
+            box-shadow: #1a1a1a;
+            transition-duration: 1s;
+            margin-top: 200px;
+            margin-left: 60px;
+        }
+
+        .so1:hover {
+            cursor: pointer;
+            box-shadow: #1a1a1a;
+            width: 350px;
+        }
+
+        .so2 {
+            border-radius: 10px;
+            border: 2px solid green;
+            width: 300px;
+            height: auto;
+            box-shadow: #1a1a1a;
+            transition-duration: 1s;
+            margin-top: 200px;
+            margin-left: 60px;
+        }
+
+        .so2:hover {
+            box-shadow: #1a1a1a;
+            width: 350px;
+            cursor: pointer;
+        }
+
+        .so3 {
+            border-radius: 10px;
+            border: 2px solid green;
+            width: 300px;
+            height: auto;
+            box-shadow: #1a1a1a;
+            transition-duration: 1s;
+            margin-top: 200px;
+            margin-left: 60px;
+        }
+
+        .so3:hover {
+            box-shadow: #1a1a1a;
+            width: 350px;
+            cursor: pointer;
+        }
+
+        .so4 {
+            border-radius: 10px;
+            border: 2px solid green;
+            width: 300px;
+            height: auto;
+            box-shadow: #1a1a1a;
+            transition-duration: 1s;
+            margin-top: 10px;
+            margin-left: 1160px;
+            position: relative;
+            bottom: 243px;
+        }
+
+        .so4:hover {
+            box-shadow: #1a1a1a;
+            width: 350px;
+            cursor: pointer;
+        }
+
+        .so5 {
+            border-radius: 10px;
+            border: 2px solid green;
+            width: 300px;
+            height: auto;
+            box-shadow: #1a1a1a;
+            transition-duration: 1s;
+            margin-top: 10px;
+            margin-left: 130px;
+            position: relative;
+            bottom: 243px;
+        }
+
+        .so5:hover {
+            box-shadow: #1a1a1a;
+            width: 350px;
+            cursor: pointer;
+        }
+
+        .so6 {
+            border-radius: 10px;
+            border: 2px solid green;
+            width: 300px;
+            height: auto;
+            box-shadow: #1a1a1a;
+            transition-duration: 1s;
+            margin-top: 10px;
+            margin-left: 190px;
+            position: relative;
+            bottom: 243px;
+        }
+
+        .so6:hover {
+            box-shadow: #1a1a1a;
+            width: 350px;
+            cursor: pointer;
+        }
+
+        .so7 {
+            border-radius: 10px;
+            border: 2px solid green;
+            width: 300px;
+            height: auto;
+            box-shadow: #1a1a1a;
+            transition-duration: 1s;
+            margin-top: 10px;
+            margin-left: 190px;
+            position: relative;
+            bottom: 243px;
+        }
+
+        .so7:hover {
+            box-shadow: #1a1a1a;
+            width: 350px;
+            cursor: pointer;
+        }
+
+        .clients {
+            background-color: #e6e6e6;
+            padding-top: 7.8rem;
+            height: 400px;
+        }
+
+        .our {
+            font-family: "montserrat-bold", sans-serif;
+            text-align: center;
+            position: relative;
+            bottom: 50px;
+            font-size: 1.7rem;
+            margin-top: 0;
+            margin-bottom: 0;
+            color: blueviolet;
+            letter-spacing: .25rem;
+        }
+
+        .part {
+            font-family: "montserrat-medium", sans-serif;
+            font-size: 2.9rem;
+            text-align: center;
+            position: relative;
+            bottom: 50px;
+        }
+
+        .apple {
+            height: 130px;
+            width: 130px;
+            margin-left: 299px;
+            position: relative;
+            bottom: 40px;
+        }
+
+        .react {
+            height: 130px;
+            width: 130px;
+            margin-left: 29px;
+            position: relative;
+            bottom: 40px;
+        }
+
+        .line {
+            width: 450px;
+            position: relative;
+            bottom: 35px;
+        }
+        /*----------------------------contact form-------------------------------------------------*/
+        #contact {
+            background-image: url("https://i.pinimg.com/736x/ec/63/44/ec6344f4f5afc5f881dcbcd66cf43a4d.jpg");
+            height: 1100px;
+            padding: 0;
+            margin: 0;
+            width: 100%;
+        }
+
+        .form-1 {
+            font-family: "montserrat-bold", sans-serif;
+            font-size: 1.3rem;
+            text-transform: uppercase;
+            letter-spacing: .25rem;
+            color: #39b54a;
+            margin-top: 0;
+            margin-bottom: 0;
+            margin-left: 670px;
+            position: relative;
+            bottom: 10px;
+        }
+
+        .vertical {
+            width: 100px;
+            height: 180px;
+            border-left: 2px solid green;
+            margin-left: 750px;
+            position: relative;
+            bottom: 70px;
+        }
+
+        .form-2 {
+            font-family: "montserrat-medium", sans-serif;
+            font-size: 2.9rem;
+            color: white;
+            margin-left: 390px;
+            position: relative;
+            bottom: 30px;
+        }
+
+        .space {
+            margin: 250px;
+        }
+      .contact {
+    width: 800px;
+    margin-left: 300px;
+    background-color: rgba(0, 0, 0, 0.75);
+    padding: 60px 50px;
+    border-radius: 5px;
+}
+.contact h3 {
+    font-family: "Montserrat", sans-serif;
+    color: #ffffff;
+    font-size: 1.3rem;
+    margin-bottom: 40px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #555;
+    padding: 10px 5px;
+    font-size: 1rem;
+    color: #fff;
+    outline: none;
+    font-family: "Montserrat", sans-serif;
+    transition-duration: 1s;
+}
+.contact-form input:hover,
+.contact-form textarea:hover{
+    border-bottom:1px solid green;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #777;
+}
+
+.contact-form textarea {
+    height: 120px;
+    resize: none;
+}
+
+.submit-btn {
+    width: 100%;
+    background-color: #2ecc71;
+    border: none;
+    color: white;
+    padding: 15px 0;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-family: "Montserrat", sans-serif;
+    transition: 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #27ae60;
+}
+/*-----------------------------------------------footer code-----------------------------------------------------*/
+#footer{
+    background-color:black;
+    padding:0;
+    margin:0;
+    height:300px;
+}
+.site-footer{
+  background: #0d0d0d;
+  color: #cfcfcf;
+  padding: 64px 20px 36px;
+}
+.footer-inner{
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  gap: 48px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.kito{
+  font-size: 40px;
+  font-weight: 600;
+  color: #2fb73b;
+  margin-top: 12px;
+  position:relative;
+  top:-10px;
+  right:-10px;
+}
+.about{
+  color: #6b6b6b;
+  max-width: 600px;
+  font-size: 15px;
+}
+.notify{
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.notify h4{
+  margin: 0;
+  font-size: 18px;
+  color: white;
+  font-weight: 700;
+}
+.notify p{
+  margin: 0;
+  font-size: 15px;
+  color: #6b6b6b;
+  line-height: 1.7;
+}
+.subscribe{
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+}
+.subscribe input{
+  flex: 1;
+  padding: 14px 16px;
+  border: 1px solid rgba(255,255,255,0.05);
+  background: rgba(255,255,255,0.02);
+  color: #cfcfcf;
+  font-size: 14px;
+  border-radius: 2px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.6);
+}
+.subscribe-btn{
+  padding: 14px 28px;
+  background: #2fb73b;
+  border: none;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 2px;
+  letter-spacing: 2px;
+}
+.subscribe-btn:hover{
+  transform: translateY(-2px);
+}
+.copyright{
+  margin-top: 40px;
+  text-align: center;
+  font-size: 13px;
+  color: #767676;
+}
+
+    </style>
+</head>
+
+<body bgcolor="black">
+    <!------------------------------------------------the bignning------------------------------------------------------>
+    <header>
+        <div id="intro">
+            <img class="img1" src="Pixora.png">
+            <i class="fa fa-bars" aria-hidden="true"></i>
+            <span class="menu">Menu</span>
+            <h3 class="welcome">Welcome To Pixora</h3>
+            <h1 class="site">We are a Marketing Group
+                <br>
+                of people who Analyse
+                <br>
+                influential brands and
+                <br>
+                digital experiences
+            </h1>
+            <a href="https://www.facebook.com/TencentCloud/"><i class="fa fa-facebook-official"></i></a>
+            <a href="https://x.com/tencentcloud/status/1372107144703582211"><i class="fa fa-twitter"></i></a>
+            <a href="https://www.instagram.com/tencentcareers/"><i class="fa fa-instagram"></i></a>
+            <a href="https://www.whatsapp.com/?lang=en"><i class="fa fa-whatsapp"></i></a>
+            <a href="#contact"><button class="button1">Do A Project</button></a>
+            <a href="#about"><button class="button2">About us</button></a>
+        </div>
+    </header>
+    <!-----------------------------------------------about us------------------------------------------------------------>
+    <section>
+        <div id="about">
+            <h3 class="hello">Hello There</h3>
+            <h1 class="we"> WE ARE <span class="pixora">PIXORA</span></h1>
+            <hr style="color:white; width:540px;">
+            <p class="paragraph">PIXORA is a dynamic marketing startup dedicated to helping brands grow with creativity,
+                strategy, and modern digital solutions. We combine fresh ideas with smart marketing techniques to build
+                strong brand identities, attract audiences, and deliver measurable results. At PIXORA, our focus is on
+                understanding every client’s unique vision and transforming it into powerful digital experiences that
+                stand out in today’s competitive world. Whether it's branding, social media, or complete marketing
+                support, PIXORA ensures every project is handled with passion,and innovation.</p>
+            <div class="count">127</div>
+            <h5 class="award">Awards Recived</h5>
+            <div class="bar"></div>
+            <div class="count2">1000+</div>
+            <h5 class="project">Projects Fineshed</h5>
+            <div class="bar2"></div>
+            <div class="count3">109+</div>
+            <h5 class="companies">Companies Partnership</h5>
+            <div class="bar3"></div>
+            <div class="count4">5000+</div>
+            <h5 class="happy">Happy clients</h5>
+        </div>
+        <div class="what">
+            <h3 class="new">What We Do</h3>
+            <h1 class="display">We’ve got everything you need to<br>launch and grow your business</h1>
+            <hr class="hr">
+            <div class="box1">
+                <i class="fa-solid fa-bolt" style="color:green;"></i>
+                <h2 class="brand">Brand Identity</h2>
+                <p class="think">Brand identity is the unique mix of visuals and style that makes a brand
+                    recognizable.<br>
+                    It includes the logo, colors, typography, and the tone a company uses.<br>
+                    These elements help people instantly identify the brand and feel connected to it.<br>
+                    A strong brand identity builds trust and creates a lasting impression.</p>
+                <i class="fa-solid fa-gem" style="color:green;"></i>
+                <h2 class="brand2">Illustration</h2>
+                <p class="think2">Brand identity is the visual personality of a company, shown through its logo, colors,
+                    fonts, and style.<br>
+                    It helps people instantly recognize the brand and feel its message without words.<br></p>
+                <i class="fa-solid fa-bullseye"></i>
+                <h2 class="brand3">Marketing</h2>
+                <p class="think3">Marketing is the process of understanding customer needs and delivering
+                    value<br>through strategies.<br>It helps brands reach the right audience, build trust, and stand out
+                    in a competitive market.<br>Effective marketing turns awareness into engagement and engagement into
+                    long-term growth.</p>
+                <i class="fa-solid fa-laptop-code"></i>
+                <h2 class="brand4">Web Design</h2>
+                <p class="think4">Web design is the process of creating visually appealing and user friendly websites
+                    that balance layout, colors,etc.<br>Good web design makes a site easy to use, fast, and engaging,
+                    helping visitors connect with the brand instantly.</p>
+                <i class="fa-solid fa-earth-asia"></i>
+                <h2 class="brand5">Advertisement</h2>
+                <p class="think5">Advertisement is the process of communicating with potential customers to<br>promote
+                    a product, service, or brand.<br>It helps businesses reach their target audience and increase brand
+                    awareness.<br>Effective advertising strategies can drive sales, build customer loyalty,<br>and
+                    create a positive brand image.</p>
+                <i class="fa-solid fa-code"></i>
+                <h2 class="brand6">web Development</h2>
+                <p class="think6">Web development is the process of creating websites and web applications<br>using
+                    programming languages, frameworks, and tools.<br>It involves designing, coding, and testing to
+                    build<br>interactive and responsive websites that provide a seamless user experience.</p>
+            </div>
+        </div>
+        <!----------------------------------------------Recent works code----------------------------------------------->
+        <div id="recent">
+            <h2 class="works">Recent Works</h2>
+            <h1 class="love">We Love What We Do, Check Out<br>
+                <span class="some">Some Of Our Latest Work</span>
+            </h1>
+            <img class="so1" src="https://uicookies.com/wp-content/uploads/2020/01/Phlox-Pro-materialize-templates.jpg">
+            <img class="so2"
+                src="https://cdn.prod.website-files.com/63fc977c14aaea404dce4439/66bdc7a750ec20286632053a_64831146555badc341541652_image%25203.png">
+            <img class="so3" src="https://i.pinimg.com/736x/3e/4e/dc/3e4edc9f6a6a4a22fb9380683cef30f5.jpg">
+            <img class="so4"
+                src="https://cdn.dribbble.com/userupload/8100876/file/original-d0999ebc8197a1d2ea390a17a0c749f8.png?resize=752x&vertical=center">
+            <img class="so5"
+                src="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/fb1c3196178275.5ea87e6ccf043.png">
+            <img class="so6" src="https://uicookies.com/wp-content/uploads/2020/01/Phlox-Pro-materialize-templates.jpg">
+            <img class="so7"
+                src="https://uicookies.com/wp-content/uploads/2020/01/Startit-website-header-design-templates.jpg">
+        </div>
+        <div class="glory">
+        </div>
+        <div class="clients">
+            <h2 class="our">Our Clients</h2>
+            <h1 class="part">Pixora has been honored to partner<br><span class="up">up with these clients</span></h1>
+            <img class="apple" src="https://preview.colorlib.com/theme/glint/images/clients/apple.png.webp">
+            <img class="react" src="https://preview.colorlib.com/theme/glint/images/clients/atom.png.webp">
+            <img class="react" src="https://preview.colorlib.com/theme/glint/images/clients/blackberry.png">
+            <img class="react" src="https://preview.colorlib.com/theme/glint/images/clients/firefox.png">
+            <img class="react" src="https://preview.colorlib.com/theme/glint/images/clients/joomla.png">
+            <img class="react" src="https://preview.colorlib.com/theme/glint/images/clients/magento.png">
+            <hr class="line">
+        </div>
+        <!-----------------------Contact Code------------------------------>
+        <div id="contact">
+            <div class="vertical">
+            </div>
+            <h2 class="form-1">Contact Us</h2>
+            <h1 class="form-2">Reach out for a new project or just<br><span class="space">Contact Us</span></h1>
+            <div class="contact">
+    <h3>Send Us A Message</h3>
+    <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="text" placeholder="Subject" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit" class="submit-btn">SUBMIT</button>
+    </form>
+</div>
+    </div>
+        </div>
+        </div>
+        </div>
+    </section>
+    </div>
+    <!---------------------------------------------footer code--------------------------------------------------->
+    <div id="footer">
+        <footer class="site-footer">
+  <div class="footer-inner">
+
+    <!-- Left -->
+    <div>
+      <div class="kito">Pixora.</div>
+      <div class="about">
+        <p>
+          Pixora is a modern platform built to bring creativity, design, and digital expression together in one place.<br>
+          Whether you're an artist, editor, creator, or someone who simply loves visuals, Pixora helps you explore fresh ideas, share your work, and connect with like-minded people.
+        </p>
+      </div>
+    </div>
+    <!---right-->
+    <div class="notify">
+      <h4>Get Notified</h4>
+      <p>
+        Our mission is to inspire every creator to push their boundaries, discover new styles, and turn imagination into<br>
+        visuals that speak louder than words.
+      </p>
+      <form class="subscribe">
+        <input type="email" placeholder="Email Address" required />
+        <button class="subscribe-btn">jOIN</button>
+      </form>
+    </div>
+  </div>
+  <div class="copyright">
+    © Copyright Pixora 2025 | Creater By Abhinav
+  </div>
+</footer>
+    </div>
+</body>
+
+</html>
